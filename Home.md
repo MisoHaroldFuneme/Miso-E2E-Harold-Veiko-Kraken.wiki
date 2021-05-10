@@ -2,7 +2,3 @@
 
 
 ## Kraken
-
-
-
-## Cypress
