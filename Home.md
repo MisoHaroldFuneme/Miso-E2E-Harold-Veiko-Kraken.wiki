@@ -1,2 +1,2 @@
-- () Kraken - Cypress
+- (https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Kraken/wiki/Kraken-Cypress) Kraken - Cypress
 - Backstop - Resemble
